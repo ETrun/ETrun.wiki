@@ -13,6 +13,7 @@ Things to be done (Sure about it):
 * remove savegame support
 
 Ideas(not sure yet):
+
 * remove XP
 * remove weapon damages & knockback (exept for panzer?)
 * improve voting system
