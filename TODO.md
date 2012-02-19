@@ -1,7 +1,7 @@
 Things to be done (Sure about it):
 
 * clean code (remove warnings)
-* remove LMS
+* remove LMS & campaign mode
 * remove single player mode
 * remove BOT support (almost done)
 * fix knows expoits (WS, callvote, etc)
