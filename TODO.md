@@ -1,19 +1,19 @@
-Things to be done (Sure about it):
+# Things to be done (Sure about it):
 
-* clean code (remove warnings)
-* remove LMS & campaign mode
-* remove single player mode
-* remove BOT support (almost done)
-* fix knows expoits (WS, callvote, etc)
-* remove warmup & timelimit
-* remove spawn times
+* remove LMS & campaign mode & stopwatch modes
+* fix know exploit (cf combinedfixes)
 * remove airstrikes & artys
 * add a new scoreboard
+* remove competition/public settings
 * add aircontrol
-* remove savegame support
+* add timer stuff (from TJMod)
+* add the ability to know the current speed at checkpoints
+* fix conerbug/wallbug
+* fix tj_drawJumps when logged out
+* fix [Timerreset](https://github.com/boutetnico/ETrun/wiki/_preview)
 
-Ideas (not sure yet):
+# Ideas (not sure yet):
 
-* remove XP
+* remove XP & skills
 * remove weapon damages & knockback (exept for panzer?)
 * improve voting system
