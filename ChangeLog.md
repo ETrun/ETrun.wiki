@@ -1,6 +1,14 @@
 ## What have been done before release :
 
-* removed botai from ETsdk
+* started from ET-GPL
+* removed bots support
 * replaced scons by GNU autotools (see README for compiling)
-* clean code
-* removed GCC warnings
+* clean code (removed warnings)
+* did many bugfixes
+* fixed callvote exploit
+* removed multiview
+* removed many unused (in timeruns context) etmain commands
+* added instant spawn
+* removed timelimit
+* removed warmup
+* removed intermission & debriefing
