@@ -10,7 +10,7 @@
 * add the ability to know the current speed at checkpoints
 * fix conerbug/wallbug
 * fix tj_drawJumps when logged out
-* fix [Timerreset](https://github.com/boutetnico/ETrun/wiki/_preview)
+* fix [Timerreset](https://github.com/boutetnico/ETrun/wiki/Timerreset)
 
 # Ideas (not sure yet):
 
