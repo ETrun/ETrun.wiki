@@ -7,7 +7,7 @@
 * did many bugfixes
 * fixed callvote exploit
 * removed multiview
-* removed many unused (in timeruns context) etmain commands
+* removed many unused (in timeruns context) etmain commands as +stats, +topshots, ready
 * added instant spawn
 * removed timelimit
 * removed warmup
