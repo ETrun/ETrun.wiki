@@ -12,3 +12,4 @@
 * removed timelimit
 * removed warmup
 * removed intermission & debriefing
+* unlimited stamina
