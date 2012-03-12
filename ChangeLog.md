@@ -7,9 +7,14 @@
 * did many bugfixes
 * fixed callvote exploit
 * removed multiview
-* removed many unused (in timeruns context) etmain commands as +stats, +topshots, ready
+* removed many unused (in timeruns context) etmain commands & cvars
 * added instant spawn
-* removed timelimit
+* removed timelimit & endgame
 * removed warmup
 * removed intermission & debriefing
 * unlimited stamina
+* removed weapon stats, player stats, XP, medals, ranks, skills & rewards
+* removed gametypes
+* hardcoded g_speed & g_gravity in order to avoid cheating
+* removed artillery & airstrikes
+* updated weaponbank: removed dynamite, ammopacks, heavy weapons (kept panzer), added binoculars to every class
