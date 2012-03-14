@@ -1,6 +1,6 @@
 # Things to be done (Sure about it):
 
-* fix know exploit (cf combinedfixes)
+* fix know exploits (cf combinedfixes) + vote exploit after vote pass
 * add a new scoreboard
 * add aircontrol
 * add timer stuff (from TJMod)
@@ -8,8 +8,13 @@
 * fix conerbug/wallbug
 * fix tj_drawJumps when logged out
 * fix [Timerreset](https://github.com/boutetnico/ETrun/wiki/Timerreset)
-* remove weapon damages & knockback (exept for panzer?)
 * improve voting system
 * update UI (vote menu)
 * remove pmove_fixed command and hardcode it to 1
-* remove mines spotting
+* remove accuracy
+* remove player collisions
+* remove dead bodies, dropped weapons, helmets
+* finish removing gibs
+* add g_physics cvar in order to perform changes on game physics
+* remove falldamage
+* enable trigger_kill
