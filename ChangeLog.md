@@ -18,3 +18,7 @@
 * hardcoded g_speed & g_gravity in order to avoid cheating
 * removed artillery & airstrikes
 * updated weaponbank: removed dynamite, ammopacks, heavy weapons (kept panzer), added binoculars to every class
+* removed mines
+* disabled damages between players
+* removed knockback (except for ourself at panzerfaust)
+* removed blood related
