@@ -1,4 +1,4 @@
-# Things to be done (Sure about it):
+# Things to be done
 
 * fix know exploits (cf combinedfixes) + vote exploit after vote pass
 * add a new scoreboard
