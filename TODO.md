@@ -1,6 +1,6 @@
 # Things to be done
 
-* fix know exploits (cf combinedfixes) + vote exploit after vote pass
+* Fix vote exploit after vote pass
 * add a new scoreboard
 * add aircontrol
 * add timer stuff (from TJMod)
