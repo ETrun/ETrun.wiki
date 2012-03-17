@@ -18,3 +18,4 @@
 * add g_physics cvar in order to perform changes on game physics
 * remove falldamage
 * enable trigger_kill
+* add a limit on name changes
