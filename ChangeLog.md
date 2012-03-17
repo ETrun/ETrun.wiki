@@ -22,3 +22,5 @@
 * disabled damages between players
 * removed knockback (except for ourself at panzerfaust)
 * removed blood related
+* added userinfo checks to prevent exploits
+* introduced g_maxConnsPerIP cvar to set a limit to connections from a same IP
