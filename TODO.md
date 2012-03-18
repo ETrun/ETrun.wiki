@@ -16,5 +16,4 @@
 * remove falldamage
 * enable trigger_kill
 * add a limit on name changes
-* remove dead bodies, dropped weapons, helmets
-* finish removing gibs
+* update limbo menu (remove skills)
