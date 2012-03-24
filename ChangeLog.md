@@ -23,5 +23,9 @@
 * removed knockback (except for ourself at panzerfaust)
 * removed blood related
 * added userinfo checks to prevent exploits
-* introduced g_maxConnsPerIP cvar to set a limit to connections from a same IP
+* introduced g_maxConnsPerIP (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars)) cvar to set a limit to connections from a same IP
 * removed corpses, dropped weapons, dropped helmets
+* added physics cvar (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* added flat jumping, doublejump, no falldamage, aircontrol (with +forward turning)
+* forced pmove_fixed 1 for team players
+* added speed meter cvar (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
