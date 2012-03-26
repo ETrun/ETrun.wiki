@@ -8,7 +8,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 **physics** _value_: changes game physics according to the given **bitflagged** _value_. Default value is 0.
 
-Availabe flags:
+Availabe flags for **physics**:
 
 0 - Classic
 
@@ -22,6 +22,16 @@ Availabe flags:
 
 ### Misc
 * **g_maxConnsPerIP** _value_: maximum connections from a same IP address. Default value is 3.
+
+* **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 3.
+
+Availabe flags for **g_enableMapEntities**:
+
+0 - Classic
+
+1 - Kill entities
+
+2 - Hurt entities
 
 ## Client side
 
