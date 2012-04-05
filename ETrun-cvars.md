@@ -33,6 +33,8 @@ Availabe flags for **g_enableMapEntities**:
 
 2 - Hurt entities
 
+* **g_forceTimerReset** _0|1_: bypass "wait 9999" on start triggers preventing timer to reset. Default value is 1.
+
 ## Client side
 
 ### Speed meter
