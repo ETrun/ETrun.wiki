@@ -29,3 +29,6 @@
 * added flat jumping, doublejump, no falldamage, aircontrol (with +forward turning)
 * forced pmove_fixed 1 for team players
 * added speed meter cvar (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* removed spawnshield
+* introduced a new cvar (g_enableMapEntities) to enable hurt and kill entities
+* added a new cvar (g_forceTimerReset) to fix timer who wouldn't reset on some maps
