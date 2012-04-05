@@ -8,7 +8,6 @@
 * fix tj_drawJumps when logged out
 * improve voting system (wair current runs to finish, time after vote take effect, cancel vote on team switch)
 * update UI (vote menu)
-* remove player collisions (ghost players)
 * add a limit on name changes
 * update limbo menu (remove skills)
 * add ice control with a new physics flag
@@ -16,4 +15,3 @@
 * add an antiflood system (cf etpub)
 * remove fog
 * draw player names
-* enable jumppads
