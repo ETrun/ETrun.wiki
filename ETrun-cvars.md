@@ -23,7 +23,7 @@ Availabe flags for **physics**:
 ### Misc
 * **g_maxConnsPerIP** _value_: maximum connections from a same IP address. Default value is 3.
 
-* **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 3.
+* **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 7.
 
 Availabe flags for **g_enableMapEntities**:
 
@@ -32,6 +32,8 @@ Availabe flags for **g_enableMapEntities**:
 1 - Kill entities
 
 2 - Hurt entities
+
+4 - Jump pads
 
 * **g_forceTimerReset** _0|1_: bypass "wait 9999" on start triggers preventing timer to reset. Default value is 1.
 
