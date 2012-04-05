@@ -32,3 +32,5 @@
 * removed spawnshield
 * introduced a new cvar (g_enableMapEntities) to enable hurt and kill entities
 * added a new cvar (g_forceTimerReset) to fix timer who wouldn't reset on some maps
+* remove player collisions (ghost players)
+* added g_enableMapEntities flag 4 to add jumppads support (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
