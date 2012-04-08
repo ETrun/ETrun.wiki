@@ -15,3 +15,4 @@
 * add an antiflood system (cf etpub)
 * remove fog
 * draw player names
+* add an antiflood system (from etpub?)
