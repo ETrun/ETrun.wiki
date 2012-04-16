@@ -43,5 +43,16 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 ### Speed meter
 * **cg_drawSpeedMeter** _0|1_: show/hide speed meter. Default value is 1.
-* **cg_speedMeterX** _0-640_: speed meter horizontal position. Default value is 340.
+* **cg_speedMeterX** _0-640_: speed meter horizontal position. Default value is 320.
 * **cg_speedMeterY** _0-480_: speed meter vertical position. Default value is 220.
+
+### Timer
+* **cg_drawTimer** _0|1_: show/hide timer. Default value is 1.
+* **cg_timerX** _0-640_: timer horizontal position. Default value is 320.
+* **cg_timerY** _0-480_: timer vertical position. Default value is 420.
+
+### Checkpoints
+* **cg_drawCheckPoints** _0|1_: show/hide checkpoints. Default value is 1.
+* **cg_checkPointsX** _0-640_: checkpoints horizontal position. Default value is 320.
+* **cg_checkPointsY** _0-480_: checkpoints vertical position. Default value is 435.
+* **cg_maxCheckPoints** _value_: maximum number of checkpoints displayed. Default value is 5.
