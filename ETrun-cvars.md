@@ -8,7 +8,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 **physics** _value_: changes game physics according to the given **bitflagged** _value_. Default value is 0.
 
-Availabe flags for **physics**:
+<pre>Availabe flags for **physics**:
 
 0 - Classic
 
@@ -18,14 +18,14 @@ Availabe flags for **physics**:
 
 4 - Double jump
 
-8 - Air control
+8 - Air control</pre>
 
 ### Misc
 * **g_maxConnsPerIP** _value_: maximum connections from a same IP address. Default value is 3.
 
-* **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 7.
+* **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 15.
 
-Availabe flags for **g_enableMapEntities**:
+<pre>Availabe flags for g_enableMapEntities:
 
 0 - Classic
 
@@ -33,7 +33,9 @@ Availabe flags for **g_enableMapEntities**:
 
 2 - Hurt entities
 
-4 - Jump pads
+4 - Jumppads (trigger_push)
+
+8 - Velocity jumppads (trigger_push_velocity)</pre>
 
 * **g_forceTimerReset** _0|1_: bypass "wait 9999" on start triggers preventing timer to reset. Default value is 1.
 
