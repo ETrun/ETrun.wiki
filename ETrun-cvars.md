@@ -8,7 +8,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 **physics** _value_: changes game physics according to the given **bitflagged** _value_. Default value is 0.
 
-<pre>Availabe flags for **physics**:
+<pre>Availabe flags for physics:
 
 0 - Classic
 
