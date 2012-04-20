@@ -4,8 +4,6 @@
 **Security**
 
 * fix vote exploit after vote pass and change team pass vote
-* add an antiflood system (from etpub?)
-* add a limit on name changes
 * check duplicate leys in userinfo string (clientUserInfoChanged)
 
 **UI**
