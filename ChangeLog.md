@@ -41,3 +41,4 @@
 * updated limbo menu
 * updated HUD
 * display player names ingame even for enemies
+* removed obituary messages
