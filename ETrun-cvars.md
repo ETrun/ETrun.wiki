@@ -20,9 +20,17 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 8 - Air control</pre>
 
-### Misc
+### Security
+
+* **g_floodProtect** _0|1_: enable/disable flood protection. Default value is 1.
+* **g_floodThreshold** _value_: limit of sent commands allowed. Default value is 8.
+* **g_floodWait** _value_: time interval between 2 commands. Default value is 768.
+
 * **g_maxConnsPerIP** _value_: maximum connections from a same IP address. Default value is 3.
 
+* **g_maxNameChanges** _value_: maximum name changes allowed by map. Use -1 to disable. Default value is 3.
+
+### Misc
 * **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 15.
 
 <pre>Availabe flags for g_enableMapEntities:
