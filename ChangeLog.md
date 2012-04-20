@@ -32,5 +32,12 @@
 * removed spawnshield
 * introduced a new cvar (g_enableMapEntities) to enable hurt and kill entities
 * added a new cvar (g_forceTimerReset) to fix timer who wouldn't reset on some maps
-* remove player collisions (ghost players)
+* removed player collisions (ghost players)
 * added g_enableMapEntities flag 4 to add jumppads support (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* added timer/checkpoints support
+* added velocity jumppads support (g_enableMapEntities flag 8) (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* forced clients to remove fog & foliage
+* forced clients to have com_maxfps > 40
+* updated limbo menu
+* updated HUD
+* display player names ingame even for enemies
