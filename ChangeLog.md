@@ -42,3 +42,5 @@
 * updated HUD
 * display player names ingame even for enemies
 * removed obituary messages
+* added a flood protection system (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* added a limit on name changes, with g_maxNameChanges (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
