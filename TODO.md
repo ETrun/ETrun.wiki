@@ -19,6 +19,7 @@
 * move player to spec after inactivity
 * add the ability to know the current speed at checkpoints
 * make some infos available to players (draw jumps speed, start/stop speed)
+* add rocketruns support
 * add login system
 * record streaming system
 * add a cup mode
