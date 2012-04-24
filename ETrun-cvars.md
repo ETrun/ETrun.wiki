@@ -6,7 +6,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 ### Game physics
 
-**physics** _value_: changes game physics according to the given **bitflagged** _value_. Default value is 0.
+**physics** _value_: changes game physics according to the given **bitflagged** _value_. Default value is 15.
 
 <pre>Availabe flags for physics:
 
@@ -31,7 +31,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **g_maxNameChanges** _value_: maximum name changes allowed by map. Use -1 to disable. Default value is 3.
 
 ### Misc
-* **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 15.
+* **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 31.
 
 <pre>Availabe flags for g_enableMapEntities:
 
@@ -43,7 +43,9 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 4 - Jumppads (trigger_push)
 
-8 - Velocity jumppads (trigger_push_velocity)</pre>
+8 - Velocity jumppads (trigger_push_velocity)
+
+16 - Location jumppads (using target_location)</pre>
 
 * **g_forceTimerReset** _0|1_: bypass "wait 9999" on start triggers preventing timer to reset. Default value is 1.
 
