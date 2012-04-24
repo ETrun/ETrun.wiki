@@ -25,7 +25,6 @@
 * add a cup mode
 * tweak turning speed
 * do #todos and fix #fixme in source :p
-* add support of jumppads using target_location (see Racesow)
 
 ## Target: next release or later or never (low priority)
 * update UI (vote menu)
