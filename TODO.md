@@ -20,16 +20,16 @@
 * start AP when timer has started (a bit earlier than in TJMod)
 * change teles (see how they are in Q3 and in Racesow)
 * move player to spec after inactivity
-* add the ability to know the current speed at checkpoints
 * make some infos available to players (draw jumps speed, start/stop speed)
 * add login system
-* record streaming system (local)
-* add a cup mode
+* record streaming system (web)
 * tweak turning speed
 * do #todos and fix #fixme in source :p
+* cross-team fireteams
 
 ## Target: next release or later or never (low priority)
-* record streaming system (web)
+* add a cup mode
+* add the ability to know the current speed at checkpoints
 * update UI (vote menu)
 * add ice control feature with a new physics flag
 * remove OB with a new physics flag
@@ -39,3 +39,4 @@
 * add rocketruns support
 * add ingame commands to know records and stuff
 * add random vote button
+* dualjump gives an height boost
