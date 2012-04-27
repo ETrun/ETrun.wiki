@@ -14,13 +14,12 @@
 **Misc**
 
 * import hide players functions from TJMod
-* add g_blockedMaps
-* start AP when timer has started (a bit earlier than in TJMod)
 * change teles (see how they are in Q3 and in Racesow)
 * move player to spec after inactivity
 * make some infos available to players (draw jumps speed, start/stop speed)
 * add login system
 * record streaming system (web)
+* add g_blockedMaps (problem with this, storing maps in a cvar is limited to 256 chars, maybe use a file or web?)
 * tweak turning speed
 * do #todos and fix #fixme in source :p
 * cross-team fireteams
