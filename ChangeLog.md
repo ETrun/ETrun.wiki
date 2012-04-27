@@ -45,3 +45,5 @@
 * added a flood protection system (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
 * added a limit on name changes, with g_maxNameChanges (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
 * added support of location jumppads (g_enableMapEntities flag 16) (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* added a new scoreboard with flexible layout
+* added save/load commands
