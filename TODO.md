@@ -8,13 +8,11 @@
 
 **UI**
 
-* add a new scoreboard (with flexible layout)
 * make an in-game menu
 * add cgaz from TJMod
 
 **Misc**
 
-* save/load commands
 * import hide players functions from TJMod
 * add g_blockedMaps
 * start AP when timer has started (a bit earlier than in TJMod)
