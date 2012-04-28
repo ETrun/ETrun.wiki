@@ -14,7 +14,6 @@
 **Misc**
 
 * import hide players functions from TJMod
-* change teles (see how they are in Q3 and in Racesow)
 * move player to spec after inactivity
 * make some infos available to players (draw jumps speed, start/stop speed)
 * add login system
