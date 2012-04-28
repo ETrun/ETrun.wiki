@@ -22,6 +22,7 @@
 * tweak turning speed
 * do #todos and fix #fixme in source :p
 * cross-team fireteams
+* hold doors open?
 
 ## Target: next release or later or never (low priority)
 * add a cup mode
