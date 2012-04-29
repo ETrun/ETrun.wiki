@@ -49,3 +49,6 @@
 * added save/load commands
 * made teleporters Q3-like3
 * players are moved to spectators after time of inactivity (g_inactivity)
+* added a new cvar cg_drawOB to enable/disable OB detector (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* added a new physics flag (16) to disable overbounce (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* made cross-team fireteams
