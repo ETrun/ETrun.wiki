@@ -20,7 +20,6 @@
 * add g_blockedMaps (problem with this, storing maps in a cvar is limited to 256 chars, maybe use a file or web?)
 * tweak turning speed
 * do #todos and fix #fixme in source :p
-* cross-team fireteams
 * hold doors open?
 
 ## Target: next release or later or never (low priority)
