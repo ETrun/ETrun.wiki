@@ -66,3 +66,6 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **cg_checkPointsX** _0-640_: checkpoints horizontal position. Default value is 320.
 * **cg_checkPointsY** _0-480_: checkpoints vertical position. Default value is 435.
 * **cg_maxCheckPoints** _value_: maximum number of checkpoints displayed. Default value is 5.
+
+### Misc
+* **cg_drawOB** _0|1_: show/hide OverBounce detector. Default value is 0.
