@@ -4,7 +4,6 @@
 **Security**
 
 * fix vote exploit after vote pass and change team pass vote
-* check duplicate keys in userinfo string (clientUserInfoChanged)
 
 **UI**
 
