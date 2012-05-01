@@ -28,7 +28,6 @@
 * add the ability to know the current speed at checkpoints
 * update UI (vote menu)
 * add ice control feature with a new physics flag
-* remove OB with a new physics flag
 * improve voting system (wait current runs to finish, time after vote take effect)
 * fix conerbug/wallbug (possible ?)
 * add CP comparison with specced player when spec
@@ -36,3 +35,4 @@
 * add ingame commands to know records and stuff
 * add random vote button
 * dualjump gives an height boost
+* custom map run scripts support
