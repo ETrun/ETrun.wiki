@@ -21,8 +21,6 @@
 * do #todos and fix #fixme in source :p
 * hold doors open?
 * do a list of ignored commands with no warnings for player (+stats, forcetapout, ect...)
-* fix OSX compilation
-* fix linux APImodule.so loading
 
 ## Target: next release or later or never (low priority)
 * add a cup mode
