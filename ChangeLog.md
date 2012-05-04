@@ -52,3 +52,4 @@
 * added a new cvar cg_drawOB to enable/disable OB detector (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
 * added a new physics flag (16) to disable overbounce (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
 * made cross-team fireteams
+* fixed team switch passvote exploit + added delayed map change
