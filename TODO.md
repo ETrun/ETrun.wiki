@@ -3,8 +3,6 @@
 ## Target: first release v1.0 (high priority)
 **Security**
 
-* fix vote exploit after vote pass and change team pass vote
-
 **UI**
 
 * make an in-game menu
