@@ -18,7 +18,9 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 4 - Double jump
 
-8 - Air control</pre>
+8 - Air control
+
+16 - No overbounce mode</pre>
 
 ### Security
 
@@ -29,6 +31,10 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **g_maxConnsPerIP** _value_: maximum connections from a same IP address. Default value is 3.
 
 * **g_maxNameChanges** _value_: maximum name changes allowed by map. Use -1 to disable. Default value is 3.
+
+### API
+* **g_useAPI** _0|1_: enable/disable use of API module. Default value is 0.
+* **g_APImodulePath** _value_: absolute path to API module. Default value is "".
 
 ### Misc
 * **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 31.
@@ -66,6 +72,14 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **cg_checkPointsX** _0-640_: checkpoints horizontal position. Default value is 320.
 * **cg_checkPointsY** _0-480_: checkpoints vertical position. Default value is 435.
 * **cg_maxCheckPoints** _value_: maximum number of checkpoints displayed. Default value is 5.
+
+### Hide other players
+* **cg_hideOthers** _0|1_: enable/disable other players hiding. Default value is 1.
+* **cg_hideRange** _value_: range of units where you want others to be hidden. Default value is 128.
+
+### Authentification
+* **cg_authToken** _value_: store your authentification token. Default value is "".
+* **cg_autoLogin** _0|1_: enable/disable auto login. Default value is 0.
 
 ### Misc
 * **cg_drawOB** _0|1_: show/hide OverBounce detector. Default value is 0.
