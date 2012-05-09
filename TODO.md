@@ -10,7 +10,6 @@
 
 **Misc**
 
-* import hide players functions from TJMod
 * make some infos available to players (draw jumps speed, start/stop speed)
 * add login system
 * record streaming system (web)
