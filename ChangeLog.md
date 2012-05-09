@@ -53,3 +53,4 @@
 * added a new physics flag (16) to disable overbounce (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
 * made cross-team fireteams
 * fixed team switch passvote exploit + added delayed map change
+* added players hiding (cg_hideOthers & cg_hideRange, cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
