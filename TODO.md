@@ -6,7 +6,6 @@
 **UI**
 
 * make an in-game menu
-* add cgaz from TJMod
 
 **Misc**
 
@@ -14,10 +13,8 @@
 * add login system
 * record streaming system (web)
 * add g_blockedMaps (problem with this, storing maps in a cvar is limited to 256 chars, maybe use a file or web?)
-* tweak turning speed
 * do #todos and fix #fixme in source :p
 * hold doors open?
-* do a list of ignored commands with no warnings for player (+stats, forcetapout, ect...)
 
 ## Target: next release or later or never (low priority)
 * add a cup mode
@@ -32,3 +29,4 @@
 * add random vote button
 * dualjump gives an height boost
 * custom map run scripts support
+* add others cgaz from TJMod
