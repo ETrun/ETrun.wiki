@@ -1,6 +1,6 @@
 # Things to be done
 
-## Target: first release v1.0 (high priority)
+## Target: first release v1.0.0 (high priority)
 **Security**
 
 **UI**
