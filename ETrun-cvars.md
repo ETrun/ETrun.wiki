@@ -20,7 +20,9 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 8 - Air control
 
-16 - No overbounce mode</pre>
+16 - No overbounce mode
+
+32 - Upmove bug fix</pre>
 
 ### Security
 
