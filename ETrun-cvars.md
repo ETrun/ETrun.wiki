@@ -57,6 +57,8 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 * **g_forceTimerReset** _0|1_: bypass "wait 9999" on start triggers preventing timer to reset. Default value is 1.
 
+* **g_holdDoorsOpen** _0|1_: disable/enable doors staying open once open. Default value is 0.
+
 ## Client side
 
 ### Speed meter
