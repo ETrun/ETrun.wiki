@@ -13,7 +13,7 @@
 * add login system
 * record streaming system (web)
 * add g_blockedMaps (problem with this, storing maps in a cvar is limited to 256 chars, maybe use a file or web?)
-* do #todos and fix #fixme in source :p
+* do #todo's and fix #fixme's, remove #remomove's in source :p
 
 ## Target: next release or later or never (low priority)
 * add a cup mode
