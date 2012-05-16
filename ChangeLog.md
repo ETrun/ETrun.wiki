@@ -56,3 +56,4 @@
 * added players hiding (cg_hideOthers & cg_hideRange, cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
 * added a new physics flag (32) for upmove bug fix (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
 * added CGaz 2 from TJMod (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* fixed locked doors + added a new cvar (g_holdDoorsOpen) to hold doors open (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
