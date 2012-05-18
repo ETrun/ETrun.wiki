@@ -6,7 +6,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 ### Game physics
 
-**physics** _value_: changes game physics according to the given **bitflagged** _value_. Default value is 15.
+**physics** _value_: changes game physics according to the given **bitflagged** _value_. Default value is 127.
 
 <pre>Availabe flags for physics:
 
@@ -16,13 +16,15 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 2 - No fall damage
 
-4 - Double jump
+4 - Ramp bounce
 
 8 - Air control
 
 16 - No overbounce mode
 
-32 - Upmove bug fix</pre>
+32 - Upmove bug fix
+
+64 - Double jump</pre>
 
 ### Security
 
