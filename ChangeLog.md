@@ -58,3 +58,6 @@
 * added CGaz 2 from TJMod (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
 * fixed locked doors + added a new cvar (g_holdDoorsOpen) to hold doors open (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
 * added Quoted-Printable encoding to ingame chat (allows using accents and special characters)
+* added player times sent in server status (times can be seen in xfire for example)
+* increased spectators speed (800 -> 1000)
+* created an ingame menu
