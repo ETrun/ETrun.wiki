@@ -5,8 +5,6 @@
 
 **UI**
 
-* make an in-game menu
-
 **Misc**
 
 * make some infos available to players (draw jumps speed, start/stop speed)
