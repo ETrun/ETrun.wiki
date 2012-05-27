@@ -1,4 +1,22 @@
-## What have been done before release :
+# Beta 2 (27/05/2012)
+
+* spectators can now vote/callvote (thanks to Zero)
+* added map existence check on callvote
+* map change is now delayed by 15sec only if there is at least one active run
+* fixed prone bug (view was acting weird while proning)
+* cg_drawfps was working only for spectators, it's now fixed
+* made ingame scoreboard bigger
+* followed client while spectating was randomly changed, it's now fixed
+* added the ability (cg_loadViewAngles) to disable loading view angles when using /load
+* added class command from TJMod
+* added a sound when you get killed by an ingame entity
+* added pressed keys from TJMod (cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* made hurt triggers slower (1sec delay between hurts)
+* scoreboard now displays your best time of the last/current run played
+* added an option (cg_autoLoad) to automatically load your saved position when you get killed
+* added a new physics flag (128) to enable slick control
+
+# Beta 1 (20/05/2012)
 
 * started from ET-GPL
 * removed bots support
