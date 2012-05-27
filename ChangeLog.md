@@ -1,4 +1,4 @@
-# Beta 2 (27/05/2012)
+## Beta 2 (27/05/2012)
 
 * spectators can now vote/callvote (thanks to Zero)
 * added map existence check on callvote
@@ -16,7 +16,7 @@
 * added an option (cg_autoLoad) to automatically load your saved position when you get killed
 * added a new physics flag (128) to enable slick control
 
-# Beta 1 (20/05/2012)
+## Beta 1 (20/05/2012)
 
 * started from ET-GPL
 * removed bots support
