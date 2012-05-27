@@ -5,6 +5,8 @@
 
 **UI**
 
+* add new hud draw keys with arrows like Defrag
+
 **Misc**
 
 * make some infos available to players (draw jumps speed, start/stop speed)
