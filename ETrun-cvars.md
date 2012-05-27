@@ -6,7 +6,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 ### Game physics
 
-**physics** _value_: changes game physics according to the given **bitflagged** _value_. Default value is 127.
+**physics** _value_: changes game physics according to the given **bitflagged** _value_. Default value is 255.
 
 <pre>Availabe flags for physics:
 
@@ -24,11 +24,13 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 32 - Upmove bug fix
 
-64 - Double jump</pre>
+64 - Double jump
+
+128 - Slick control</pre>
 
 ### Security
 
-* **g_floodProtect** _0|1_: enable/disable flood protection. Default value is 1.
+* **g_floodProtect** _0|1_: disable/enable flood protection. Default value is 1.
 * **g_floodThreshold** _value_: limit of sent commands allowed. Default value is 8.
 * **g_floodWait** _value_: time interval between 2 commands. Default value is 768.
 
@@ -37,7 +39,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **g_maxNameChanges** _value_: maximum name changes allowed by map. Use -1 to disable. Default value is 3.
 
 ### API
-* **g_useAPI** _0|1_: enable/disable use of API module. Default value is 0.
+* **g_useAPI** _0|1_: disable/enable use of API module. Default value is 0.
 * **g_APImodulePath** _value_: absolute path to API module. Default value is "".
 
 ### Misc
@@ -57,14 +59,14 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 16 - Location jumppads (using target_location)</pre>
 
-* **g_forceTimerReset** _0|1_: bypass "wait 9999" on start triggers preventing timer to reset. Default value is 1.
+* **g_forceTimerReset** _0|1_: turn off/on bypass "wait 9999" on start triggers preventing timer to reset. Default value is 1.
 
 * **g_holdDoorsOpen** _0|1_: disable/enable doors staying open once open. Default value is 0.
 
 ## Client side
 
 ### Speed meter
-* **cg_drawSpeedMeter** _0|1_: show/hide speed meter. Default value is 1.
+* **cg_drawSpeedMeter** _0|1_: hide/show speed meter. Default value is 1.
 * **cg_speedMeterX** _0-640_: speed meter horizontal position. Default value is 320.
 * **cg_speedMeterY** _0-480_: speed meter vertical position. Default value is 220.
 
@@ -72,23 +74,31 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **cg_drawCGaz** _0|1_: show/hide CGaz. Default value is 0.
 
 ### Timer
-* **cg_drawTimer** _0|1_: show/hide timer. Default value is 1.
+* **cg_drawTimer** _0|1_: hide/show timer. Default value is 1.
 * **cg_timerX** _0-640_: timer horizontal position. Default value is 320.
 * **cg_timerY** _0-480_: timer vertical position. Default value is 420.
 
 ### Checkpoints
-* **cg_drawCheckPoints** _0|1_: show/hide checkpoints. Default value is 1.
+* **cg_drawCheckPoints** _0|1_: hide/show checkpoints. Default value is 1.
 * **cg_checkPointsX** _0-640_: checkpoints horizontal position. Default value is 320.
 * **cg_checkPointsY** _0-480_: checkpoints vertical position. Default value is 435.
 * **cg_maxCheckPoints** _value_: maximum number of checkpoints displayed. Default value is 5.
 
 ### Hide other players
-* **cg_hideOthers** _0|1_: enable/disable other players hiding. Default value is 1.
+* **cg_hideOthers** _0|1_: disable/enable other players hiding. Default value is 1.
 * **cg_hideRange** _value_: range of units where you want others to be hidden. Default value is 128.
+
+### Draw pressed keys
+* **cg_drawKeys** _0|1|2_: type of pressed keys. Use 0 to disable. Default value is 1.
+* **cg_keysX** _0-640_: keys horizontal position. Default value is 550.
+* **cg_keysY** _0-480_: keys vertical position. Default value is 300.
+* **cg_keysSize** _value_: size of displayed keys. Default value is 64.
 
 ### Authentification
 * **cg_authToken** _value_: store your authentification token. Default value is "".
-* **cg_autoLogin** _0|1_: enable/disable auto login. Default value is 0.
+* **cg_autoLogin** _0|1_: disable/enable auto login. Default value is 0.
 
 ### Misc
-* **cg_drawOB** _0|1_: show/hide OverBounce detector. Default value is 0.
+* **cg_drawOB** _0|1_: hide/show OverBounce detector. Default value is 0.
+* **cg_loadViewAngles** _0|1_: disable/enable restoring player view angles when loading its position. Default value is 1.
+* **cg_autoLoad** _0|1_: disable/enable automatically restore player position when he gets killed. Default value is 1.
