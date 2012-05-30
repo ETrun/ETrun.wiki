@@ -28,3 +28,4 @@
 * custom map run scripts support
 * add others cgaz from TJMod
 * fix API module using on OSX (bus error when creating a new thread)
+* improve ingame chat, you see the last 10 messages like in CSS
