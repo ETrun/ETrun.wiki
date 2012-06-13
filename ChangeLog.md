@@ -1,3 +1,15 @@
+## Beta 3 (not released yet)
+
+* fixed map change delay bug
+* login system
+* /records command
+* record streaming system
+* force cl_maxpackets >= 30
+* changed scoreboard "status" field, show login (L), CGaz (C), Running (R)
+* added PB checkpoints loading (loadCheckpoints command)
+* disabled drowning (g_disableDrowning cvar)
+* added "/callvote randommap"
+
 ## Beta 2 (27/05/2012)
 
 * spectators can now vote/callvote (thanks to Zero)
