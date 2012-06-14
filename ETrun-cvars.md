@@ -93,7 +93,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 ### Draw pressed keys
 * **cg_drawKeys** _0|1|2_: type of pressed keys. Use 0 to disable. Default value is 1.
 * **cg_keysX** _0-640_: keys horizontal position. Default value is 550.
-* **cg_keysY** _0-480_: keys vertical position. Default value is 300.
+* **cg_keysY** _0-480_: keys vertical position. Default value is 210.
 * **cg_keysSize** _value_: size of displayed keys. Default value is 64.
 
 ### Authentification
