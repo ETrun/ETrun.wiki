@@ -63,6 +63,8 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 * **g_holdDoorsOpen** _0|1_: disable/enable doors staying open once open. Default value is 0.
 
+* **g_disableDrowning** _0|1_: disable/enable drowning. Default value is 1.
+
 ## Client side
 
 ### Speed meter
@@ -95,7 +97,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **cg_keysSize** _value_: size of displayed keys. Default value is 64.
 
 ### Authentification
-* **cg_authToken** _value_: store your authentification token. Default value is "".
+* **cg_timerunsToken** _value_: store your timeruns.net authentification token. Default value is "".
 * **cg_autoLogin** _0|1_: disable/enable auto login. Default value is 0.
 
 ### Misc
