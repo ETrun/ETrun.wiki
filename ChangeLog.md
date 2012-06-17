@@ -1,4 +1,10 @@
-## Beta 3 (not released yet)
+## Beta 4 (not released yet)
+
+* added a new cvar cg_viewLog to view ET Console outside of the game
+* fixed scoreboard bug in Status field (Issue #1)
+* some bugfixes
+
+## Beta 3 (14/06/2012)
 
 * fixed map change delay bug
 * login system
