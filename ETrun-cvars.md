@@ -104,3 +104,4 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **cg_drawOB** _0|1_: hide/show OverBounce detector. Default value is 0.
 * **cg_loadViewAngles** _0|1_: disable/enable restoring player view angles when loading its position. Default value is 1.
 * **cg_autoLoad** _0|1_: disable/enable automatically restore player position when he gets killed. Default value is 1.
+* **cg_viewLog** _0|1_: disable/enable displaying the game console outside of the game. Default value is 0.
