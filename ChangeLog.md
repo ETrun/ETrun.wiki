@@ -1,7 +1,8 @@
 ## Beta 4 (not released yet)
 
 * added a new cvar cg_viewLog to view ET Console outside of the game
-* fixed scoreboard bug in Status field (Issue #1)
+* fixed scoreboard bug in "Status" field (Issue #1)
+* added "Speed" field for spectators on scoreboard
 * some bugfixes
 
 ## Beta 3 (14/06/2012)
