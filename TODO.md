@@ -1,5 +1,9 @@
 # Things to be done
 
+* increase noclip speed
+* autoload restores current weapon
+* Handle specific map settings (physics, save/load, drowning, hold doors open)
+* improve OB detector (below OB)
 * see the delta between old and new rec when it gets improved
 * banners printing to all players for SB updates
 * speclock/specinvite
