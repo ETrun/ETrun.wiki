@@ -1,5 +1,6 @@
 # Things to be done
 
+* cg_hideme
 * increase noclip speed
 * autoload restores current weapon
 * Handle specific map settings (physics, save/load, drowning, hold doors open)
@@ -12,7 +13,7 @@
 * add new hud draw keys with arrows like Defrag
 * make some infos available to players (draw jumps speed, start/stop speed)
 * do #todo's and fix #fixme's, remove #removeme's in source :p
-* add a cup mode
+* add a cup mode (can't spec, force client to record, cg_hidme 1 forced, can't see times)
 * add the ability to know the current speed/run time at checkpoints
 * fix conerbug/wallbug (possible ?)
 * add CP comparison with specced player when spec
