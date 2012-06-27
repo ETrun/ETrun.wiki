@@ -1,5 +1,6 @@
 # Things to be done
 
+* remove 1sec delay on hurt triggers
 * cg_hideme
 * increase noclip speed
 * autoload restores current weapon
