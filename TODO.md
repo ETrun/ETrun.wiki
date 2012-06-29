@@ -1,5 +1,10 @@
 # Things to be done
 
+## ETrun
+
+* when players set a new PB, make it visible for all players in the console
+* have AP physics enabled at all time when logged out, even when the timer isn't running
+* when you tie the server record it says "has beaten <player>" but it should say "has tied <player>" or "has tied the server record" would be better because more than 2 players can tie
 * remove 1sec delay on hurt triggers
 * cg_hideme
 * increase noclip speed
@@ -25,3 +30,9 @@
 * add others cgaz from TJMod
 * fix API module using on OSX (bus error when creating a new thread)
 * improve ingame chat, you see the last 10 messages like in CSS
+
+## Site
+
+* fix encoding issues with some map names
+* fix errors whis ties and rank/rec counts
+* make it possible to search for maps
