@@ -7,6 +7,8 @@
 * added private message command /m
 * added autodemo (cg_autoDemo)
 * added custom mapscripts support + colored start/stop entities
+* when players set a new PB, it is now visible for all players in the console
+* when you tie the server record it now says "has tied <player>"
 
 ## Beta 4 (17/06/2012)
 
