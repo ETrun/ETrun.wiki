@@ -1,3 +1,20 @@
+## List of supported maps
+
+* adlernest
+* braundorf_b4
+* bremen_b3
+* frostbite
+* fueldump
+* goldrush
+* oasis
+* radar
+* railgun
+* sp_delivery_te
+* supply
+* lnatrickjump
+
+## Misc
+
 func_fakebrush for just creating a brush, need to set contents.
 e.g. contents 1 = clip => will make it a clip brush..
 Trigger: 1073741824
