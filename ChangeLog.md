@@ -1,3 +1,13 @@
+## Beta 5 (not released yet)
+
+* removed delay between hurts on hurt triggers to prevent bypass of them
+* added hideme feature (cg_hideMe)
+* added spec(un)lock, spec(un)invite commands
+* enabled aircontrol for non logged players
+* added private message command /m
+* added autodemo (cg_autoDemo)
+* added custom mapscripts support + colored start/stop entities
+
 ## Beta 4 (17/06/2012)
 
 * added a new cvar cg_viewLog to view ET Console outside of the game
