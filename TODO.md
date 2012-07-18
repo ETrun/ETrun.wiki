@@ -2,8 +2,6 @@
 
 ## ETrun
 
-* when players set a new PB, make it visible for all players in the console
-* when you tie the server record it says "has beaten <player>" but it should say "has tied <player>" or "has tied the server record" would be better because more than 2 players can tie
 * increase noclip speed
 * autoload restores current weapon
 * Handle specific map settings (physics, save/load, drowning, hold doors open)
@@ -27,6 +25,5 @@
 
 ## Site
 
-* fix encoding issues with some map names
 * fix errors whis ties and rank/rec counts
 * make it possible to search for maps
