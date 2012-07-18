@@ -7,7 +7,6 @@
 * Handle specific map settings (physics, save/load, drowning, hold doors open)
 * improve OB detector (below OB)
 * see the delta between old and new rec when it gets improved
-* banners printing to all players for SB updates
 * add new hud draw keys with arrows like Defrag
 * make some infos available to players (draw jumps speed, start/stop speed)
 * do #todo's and fix #fixme's, remove #removeme's in source :p
