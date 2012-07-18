@@ -42,6 +42,9 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **g_useAPI** _0|1_: disable/enable use of API module. Default value is 0.
 * **g_APImodulePath** _value_: absolute path to API module. Default value is "".
 
+### Custom mapscripts
+* **g_mapScriptDirectory** _value_: name of custom mapscripts directory. Default value is "custommapscripts".
+
 ### Misc
 * **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 31.
 
@@ -90,6 +93,9 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **cg_hideOthers** _0|1_: disable/enable other players hiding. Default value is 1.
 * **cg_hideRange** _value_: range of units where you want others to be hidden. Default value is 128.
 
+### Hide yourself from other players
+* **cg_hideMe** _0|1_: disable/enable hiding from other players. Default value is 0.
+
 ### Draw pressed keys
 * **cg_drawKeys** _0|1|2_: type of pressed keys. Use 0 to disable. Default value is 1.
 * **cg_keysX** _0-640_: keys horizontal position. Default value is 550.
@@ -105,3 +111,4 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **cg_loadViewAngles** _0|1_: disable/enable restoring player view angles when loading its position. Default value is 1.
 * **cg_autoLoad** _0|1_: disable/enable automatically restore player position when he gets killed. Default value is 1.
 * **cg_viewLog** _0|1_: disable/enable displaying the game console outside of the game. Default value is 0.
+* **cg_autoDemo** _0|1_: disable/enable recording demos automatically. Default value is 0.
