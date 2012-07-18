@@ -13,6 +13,67 @@
 * supply
 * lnatrickjump
 
+## Adding timerun entities to an existing map script
+
+Take the map script, located in map pk3 in maps fodler.
+Look for this block:
+<pre>
+game_manager
+{
+	spawn
+	{
+</pre>
+We put timerun entities in `spawn` block, so that they are placed in the map when the map is loaded.
+
+Here is an example of a start point:
+
+<pre>
+// Trigger multiple
+create
+{
+	scriptname "startfield"
+	origin "340 -3104 1516" // x y z coordinates of entity position
+	mins "-28 -24 -20"
+	maxs "28 24 20"
+	classname "trigger_multiple"
+	target "starttimer1"
+	contents "1073741824"
+}
+// Start timer
+create
+{
+	scriptname "start"
+	origin "340 -3104 1516" // x y z coordinates of entity position
+	classname "target_startTimer"
+	targetname "starttimer1"
+	name "East to truck" // Run name
+}
+// Colored start_1 entity
+create
+{
+	scriptname "start_1"
+	origin "380 -3140 1600" // x y z coordinates of entity position
+	classname "misc_gamemodel"
+	mins "-90 -90 -25"
+	maxs "90 90 25"
+	model "models/mapobjects/timerun/start_1.md3"
+	fps "12"
+	frames "26"
+	start "0"
+	spawnflags "2"
+}
+</pre>
+
+Basically, you can copy/paste these entities and change `origin` to coordinates where you want to put start of run in the map. You must put a run name too.
+
+To get coordinates you can use ingame command `/viewpos`.
+
+Then make the same for stop entity, and make sure to use the same run name, and to replace `start_1` with `stop_1`.
+
+Save your script and put it in `etrun/custommapscripts/` then you can test it by loading the map (`/map map_name`).
+
+You will find example of scripts [there](https://github.com/boutetnico/ETrun/tree/master/etrun/custommapscripts).
+
 ## Misc
 
 func_fakebrush for just creating a brush, need to set contents.
