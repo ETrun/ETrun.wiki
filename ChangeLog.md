@@ -10,6 +10,7 @@
 * when players set a new PB, it is now visible for all players in the console
 * when you tie the server record it now says "has tied <player>"
 * added banners printing to all players for SB updates
+* small changes & fixes
 
 ## Beta 4 (17/06/2012)
 
