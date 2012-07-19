@@ -1,4 +1,4 @@
-## Beta 5 (not released yet)
+## Beta 5 (18/06/2012)
 
 * removed delay between hurts on hurt triggers to prevent bypass of them
 * added hideme feature (cg_hideMe)
