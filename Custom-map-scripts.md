@@ -12,6 +12,7 @@
 * sp_delivery_te
 * supply
 * lnatrickjump
+* chocojump1_3
 
 ## Adding timerun entities to an existing map script
 
@@ -25,7 +26,9 @@ game_manager
 </pre>
 We put timerun entities in `spawn` block, so that they are placed in the map when the map is loaded.
 
-Here is an example of a start point:
+### Starting & ending points
+
+Here is an example of a starting point:
 
 <pre>
 // Trigger multiple
@@ -69,6 +72,50 @@ Basically, you can copy/paste these entities and change `origin` to coordinates 
 To get coordinates you can use ingame command `/viewpos`.
 
 Then make the same for stop entity, and make sure to use the same run name, and to replace `start_1` with `stop_1`.
+
+### Checkpoints
+
+Example of checkpoint:
+<pre>
+create
+{
+	scriptname "checkfield"
+	origin "1520 -4080 368"
+	mins "-272 -16 -208"
+	maxs "272 16 208"
+	classname "trigger_multiple"
+	target "check2"
+	contents "1073741824"
+}
+
+create
+{
+	scriptname "check"
+	origin "1520 -4080 368"
+	classname "target_checkpoint"
+	targetname "check2"
+	name "Allies left to flag"
+}
+</pre>
+
+You can make an amount of checkpoints mandatory, by adding `mincheckpoints "<number_of_required_checkpoints>"` on `target_stopTimer` entity, for example if you want to force player to trigger 2 checkpoints, use `mincheckpoints "2"`.
+
+For example:
+
+<pre>
+create
+{
+	scriptname "stop"
+	origin "3456 -2280 320"
+	classname "target_stopTimer"
+	targetname "stoptimerx"
+	name "Allies right to flag"
+	mincheckpoints "2"
+}
+</pre>
+
+
+### Testing
 
 Save your script and put it in `etrun/custommapscripts/` then you can test it by loading the map (`/map map_name`).
 
