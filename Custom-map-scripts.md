@@ -71,7 +71,7 @@ Basically, you can copy/paste these entities and change `origin` to coordinates 
 
 To get coordinates you can use ingame command `/viewpos`.
 
-Then make the same for stop entity, and make sure to use the same run name, and to replace `start_1` with `stop_1`.
+Then make the same for stop entity, and make sure to use the same run `name`, to replace `start_` with `stop_` and to change `target` & `targetname`.
 
 ### Checkpoints
 
