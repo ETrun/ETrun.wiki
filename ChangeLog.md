@@ -1,4 +1,4 @@
-## Beta 6 (XX/06/2012)
+## Beta 6 (22/06/2012)
 
 * fixed VQ3 & VET accels
 * allowed save while proning/crouching/in the air for VET
