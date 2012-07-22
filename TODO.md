@@ -2,6 +2,7 @@
 
 ## ETrun
 
+* fix VQ3 & VET accel (pm_accelerate) and reset their records
 * increase noclip speed
 * autoload restores current weapon
 * Handle specific map settings (physics, save/load, drowning, hold doors open)
