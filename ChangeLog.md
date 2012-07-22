@@ -1,3 +1,9 @@
+## Beta 6 (XX/06/2012)
+
+* fixed VQ3 & VET accels
+* allowed save while proning/crouching/in the air for VET
+* disabled Q3-teleporters style for VET
+
 ## Beta 5 (18/06/2012)
 
 * removed delay between hurts on hurt triggers to prevent bypass of them
