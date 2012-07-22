@@ -2,7 +2,6 @@
 
 ## ETrun
 
-* fix VQ3 & VET accel (pm_accelerate) and reset their records
 * increase noclip speed
 * autoload restores current weapon
 * Handle specific map settings (physics, save/load, drowning, hold doors open)
@@ -27,3 +26,4 @@
 
 * fix errors whis ties and rank/rec counts
 * make it possible to search for maps
+* reset VET & VQ3 records
