@@ -36,7 +36,6 @@ Here is an example of a starting point:
 // Trigger multiple
 create
 {
-	scriptname "startfield"
 	origin "340 -3104 1516" // x y z coordinates of entity position
 	mins "-28 -24 -20"
 	maxs "28 24 20"
@@ -47,7 +46,6 @@ create
 // Start timer
 create
 {
-	scriptname "start"
 	origin "340 -3104 1516" // x y z coordinates of entity position
 	classname "target_startTimer"
 	targetname "starttimer1"
@@ -56,7 +54,6 @@ create
 // Colored start_1 entity
 create
 {
-	scriptname "start_1"
 	origin "380 -3140 1600" // x y z coordinates of entity position
 	classname "misc_gamemodel"
 	mins "-90 -90 -25"
@@ -81,7 +78,6 @@ Example of checkpoint:
 <pre>
 create
 {
-	scriptname "checkfield"
 	origin "1520 -4080 368"
 	mins "-272 -16 -208"
 	maxs "272 16 208"
@@ -92,7 +88,6 @@ create
 
 create
 {
-	scriptname "check"
 	origin "1520 -4080 368"
 	classname "target_checkpoint"
 	targetname "check2"
@@ -107,7 +102,6 @@ For example:
 <pre>
 create
 {
-	scriptname "stop"
 	origin "3456 -2280 320"
 	classname "target_stopTimer"
 	targetname "stoptimerx"
