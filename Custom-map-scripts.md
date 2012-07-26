@@ -117,6 +117,17 @@ Save your script and put it in `etrun/custommapscripts/` then you can test it by
 
 You will find example of scripts [there](https://github.com/boutetnico/ETrun/tree/master/etrun/custommapscripts).
 
+## Deleting entities in an existing map
+
+You can delete entities by `target` or by `targetname`. 
+Here is an example how to delete by `target`:
+<pre>
+delete
+{
+  target "t76889"
+}
+</pre>
+
 ## Misc
 
 func_fakebrush for just creating a brush, need to set contents.
