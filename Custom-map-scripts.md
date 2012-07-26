@@ -14,7 +14,9 @@
 * lnatrickjump
 * chocojump1_3
 * quakejump
-* KJ
+* kj
+* ldtj_b1
+* tutorialjump
 
 ## Adding timerun entities to an existing map script
 
