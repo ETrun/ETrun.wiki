@@ -1,10 +1,17 @@
-## Beta 6 (22/06/2012)
+## Beta 7 (XX/07/2012)
+
+* VET: fixed cushion 'bug'
+* VET: when killed, your timer was reset, now only self kill resets your timer
+* added save2/load2 (cf [ETrun client commands](https://github.com/boutetnico/ETrun/wiki/ETrun-client-commands))
+* VQ3: removed ramp bounce
+
+## Beta 6 (22/07/2012)
 
 * fixed VQ3 & VET accels
 * allowed save while proning/crouching/in the air for VET
 * disabled Q3-teleporters style for VET
 
-## Beta 5 (18/06/2012)
+## Beta 5 (18/07/2012)
 
 * removed delay between hurts on hurt triggers to prevent bypass of them
 * added hideme feature (cg_hideMe)
