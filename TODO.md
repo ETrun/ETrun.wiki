@@ -26,4 +26,3 @@
 
 * fix errors whis ties and rank/rec counts
 * make it possible to search for maps
-* reset VET & VQ3 records
