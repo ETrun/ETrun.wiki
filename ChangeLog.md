@@ -4,7 +4,7 @@
 * VET: when killed, your timer was reset, now only self kill resets your timer
 * VQ3: removed ramp bounce
 * added save2/load2 (cf [ETrun client commands](https://github.com/boutetnico/ETrun/wiki/ETrun-client-commands))
-* Added delete script command (cf [Custom map scripts](https://github.com/boutetnico/ETrun/wiki/Custom-map-scripts))
+* added delete script command (cf [Custom map scripts](https://github.com/boutetnico/ETrun/wiki/Custom-map-scripts))
 
 ## Beta 6 (22/07/2012)
 
