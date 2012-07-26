@@ -1,9 +1,10 @@
-## Beta 7 (XX/07/2012)
+## Beta 7 (26/07/2012)
 
 * VET: fixed cushion 'bug'
 * VET: when killed, your timer was reset, now only self kill resets your timer
-* added save2/load2 (cf [ETrun client commands](https://github.com/boutetnico/ETrun/wiki/ETrun-client-commands))
 * VQ3: removed ramp bounce
+* added save2/load2 (cf [ETrun client commands](https://github.com/boutetnico/ETrun/wiki/ETrun-client-commands))
+* Added delete script command (cf [Custom map scripts](https://github.com/boutetnico/ETrun/wiki/Custom-map-scripts))
 
 ## Beta 6 (22/07/2012)
 
