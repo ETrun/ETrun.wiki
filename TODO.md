@@ -15,9 +15,7 @@
 * fix conerbug/wallbug (possible ?)
 * add CP comparison with specced player when spec
 * add rocketruns support
-* add ingame commands to know records and stuff
-* dualjump gives an height boost
-* custom map run scripts support
+* add ingame commands like !top
 * add others cgaz from TJMod
 * fix API module using on OSX (bus error when creating a new thread)
 * improve ingame chat, you see the last 10 messages like in CSS
