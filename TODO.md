@@ -2,6 +2,7 @@
 
 ## ETrun
 
+* fix map voting exploit after vote pass
 * increase noclip speed
 * autoload restores current weapon
 * Handle specific map settings (physics, save/load, drowning, hold doors open)
@@ -19,6 +20,7 @@
 * add others cgaz from TJMod
 * fix API module using on OSX (bus error when creating a new thread)
 * improve ingame chat, you see the last 10 messages like in CSS
+* add a last chance after vote pass, check Warsow and think about a way to set a timeout to prevent player to delay map changes
 
 ## Site
 
