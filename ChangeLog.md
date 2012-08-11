@@ -1,3 +1,7 @@
+## Beta 8 (xx/xx/2012)
+
+* added new defrag-like drawkeys
+
 ## Beta 7 (26/07/2012)
 
 * VET: fixed cushion 'bug'
