@@ -8,7 +8,6 @@
 * Handle specific map settings (physics, save/load, drowning, hold doors open)
 * improve OB detector (below OB)
 * see the delta between old and new rec when it gets improved
-* add new hud draw keys with arrows like Defrag
 * make some infos available to players (draw jumps speed, start/stop speed)
 * do #todo's and fix #fixme's, remove #removeme's in source :p
 * add a cup mode (can't spec, force client to record, cg_hidme 1 forced, can't see times)
