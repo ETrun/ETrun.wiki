@@ -1,6 +1,7 @@
 ## Beta 8 (xx/xx/2012)
 
 * added new defrag-like drawkeys
+* fix map voting exploit after vote pass
 
 ## Beta 7 (26/07/2012)
 
