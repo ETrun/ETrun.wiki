@@ -68,6 +68,8 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 * **g_disableDrowning** _0|1_: disable/enable drowning. Default value is 1.
 
+* **g_cupMode** _0|1_: disable/enable cup mode. Default value is 0.
+
 ## Client side
 
 ### Speed meter
@@ -76,7 +78,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **cg_speedMeterY** _0-480_: speed meter vertical position. Default value is 220.
 
 ### CGaz
-* **cg_drawCGaz** _0|1_: show/hide CGaz. Default value is 0.
+* **cg_drawCGaz** _0|1|2|3|4_: type of CGaz HUD. Use 0 to disable. Default value is 0.
 
 ### Timer
 * **cg_drawTimer** _0|1_: hide/show timer. Default value is 1.
@@ -97,7 +99,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **cg_hideMe** _0|1_: disable/enable hiding from other players. Default value is 0.
 
 ### Draw pressed keys
-* **cg_drawKeys** _0|1|2_: type of pressed keys. Use 0 to disable. Default value is 1.
+* **cg_drawKeys** _0|1|2|3_: type of pressed keys. Use 0 to disable. Default value is 1.
 * **cg_keysX** _0-640_: keys horizontal position. Default value is 550.
 * **cg_keysY** _0-480_: keys vertical position. Default value is 210.
 * **cg_keysSize** _value_: size of displayed keys. Default value is 64.
