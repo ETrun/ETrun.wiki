@@ -1,6 +1,6 @@
 ## Beta 8 (15/08/2012)
 
-* added new defrag-like drawkeys (cg_drawKeys 3)
+* added new defrag-like drawkeys keyset (cg_drawKeys 3)
 * added missing CGaz from TJMod (cg_drawCGaz 1,3 4)
 * fixed [aircontrol bug](https://github.com/boutetnico/ETrun/issues/3) reported by Stealth
 * added new [hurt&gib sounds](http://forum.timeruns.net/viewtopic.php?f=6&t=141) 
