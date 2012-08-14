@@ -1,7 +1,12 @@
-## Beta 8 (xx/xx/2012)
+## Beta 8 (15/08/2012)
 
-* added new defrag-like drawkeys
-* fix map voting exploit after vote pass
+* added new defrag-like drawkeys (cg_drawKeys 3)
+* added missing CGaz from TJMod (cg_drawCGaz 1,3 4)
+* fixed [aircontrol bug](https://github.com/boutetnico/ETrun/issues/3) reported by Stealth
+* ingame scoreboard now shows max speed of run currently played (the run where you set your best time)
+* fixed [run max speed issue](https://github.com/boutetnico/ETrun/issues/4) reported by Stealth
+* fixed map voting exploit after vote pass
+* fixed some random bugs, please report any crash/bug on forum!
 
 ## Beta 7 (26/07/2012)
 
