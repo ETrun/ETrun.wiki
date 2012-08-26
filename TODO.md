@@ -21,5 +21,3 @@
 
 ## Site
 
-* fix errors whis ties and rank/rec counts
-* make it possible to search for maps
