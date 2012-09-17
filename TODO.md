@@ -2,7 +2,6 @@
 
 ## ETrun
 
-* improve cup mode(cg_hidme 1 forced)
 * increase noclip speed
 * autoload restores current weapon
 * Handle specific map settings (physics, save/load, drowning, hold doors open)
