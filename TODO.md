@@ -2,6 +2,7 @@
 
 ## ETrun
 
+* add a cvar to autoload checkpoints
 * increase noclip speed
 * autoload restores current weapon
 * Handle specific map settings (physics, save/load, drowning, hold doors open)
