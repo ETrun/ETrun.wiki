@@ -1,3 +1,9 @@
+## Beta 9 (19/09/2012)
+
+* added popups control cvars
+* added /rank command
+* added /h command
+
 ## Beta 8 (15/08/2012)
 
 * added new defrag-like drawkeys keyset (cg_drawKeys 3)

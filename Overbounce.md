@@ -1,4 +1,6 @@
-Some info about OB:
+# Overbounce
+
+Some info collected about OB
 
 From Zero:
 "It has something to do with snapvector afaik
