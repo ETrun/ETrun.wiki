@@ -2,9 +2,7 @@
 
 ### Classic save/load
 
-<pre>
-/save [slot id]
-</pre>
+`/save [slot id]`
 Saves your current position to the given slot id (0 by default).
 
 <pre>
