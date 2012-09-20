@@ -108,6 +108,12 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 * **cg_timerunsToken** _value_: store your timeruns.net authentification token. Default value is "".
 * **cg_autoLogin** _0|1_: disable/enable auto login. Default value is 0.
 
+### Popups
+* **cg_numPopups** _value_: number of popups displayed on HUD. Default value is 5.
+* **cg_popupTime** _value_: delay in msec between popups. Default value is 1000.
+* **cg_popupStayTime** _value_: time in msecs that popup will stay before fading. Default value is 2000.
+* **cg_popupFadeTime** _value_: time in msecs that popup takes to fade out. Default value is 2500.
+
 ### Misc
 * **cg_drawOB** _0|1_: hide/show OverBounce detector. Default value is 0.
 * **cg_loadViewAngles** _0|1_: disable/enable restoring player view angles when loading its position. Default value is 1.
