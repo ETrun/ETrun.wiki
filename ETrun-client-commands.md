@@ -2,7 +2,9 @@
 
 ### Classic save/load
 
-`/save [slot id]`
+<pre>
+/save [slot id]
+</pre>
 Saves your current position to the given slot id (0 by default).
 
 <pre>
@@ -46,6 +48,17 @@ Request records of timeruns.net of every runs in the current map and print them.
 /loadCheckpoints [run name or id]
 </pre>
 Loads your PB record's checkpoints for the given run name or id (run #0 by default).
+
+<pre>
+/h [command]
+</pre>
+List ETrun commands or show help about given command if any.
+
+<pre>
+/rank [userName] [mapName] [runName] [physicsName]
+</pre>
+List from -5 to +5 records times & ranks.
+When no option provided, this command will only work if requester if logged in, it will gives his rank on first run of current map with current physics settings. Otherwise, it will give output according to given options.
 
 ## Misc
 
