@@ -1,3 +1,9 @@
+## Beta 10 (02/10/2012)
+
+* bring back Windows XP compatibility
+* fixed [spectators voice chat issue](https://github.com/boutetnico/ETrun/issues/6)
+* fixed crash on map change bug
+
 ## Beta 9 (19/09/2012)
 
 * added popups control cvars
