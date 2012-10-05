@@ -22,3 +22,4 @@
 ## Site
 
 * make a tutorial on how to run a server
+* make a map database
