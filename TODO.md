@@ -9,7 +9,6 @@
 * add a cvar for settings about keeping demos (cg_keepDemos), only PB, all...
 * add an option to /loadCheckpoints command to load checkpoints from other players
 * clean demos name (map/run) before saving it
-* increase noclip speed
 * see the delta between old and new rec when it gets improved
 * make some infos available to players (draw jumps speed, start/stop speed)
 * check g_sendscore func (https://github.com/etlegacy/etlegacy/commit/2226767ca557a979b2f60b9d4cac77fe6527a9b8)
