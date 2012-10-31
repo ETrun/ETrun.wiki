@@ -4,7 +4,6 @@
 
 ### 1.0.0
 
-* add a cvar to autoload checkpoints
 * add a cvar for permanent speclock (cg_speclock)
 * add a cvar for settings about keeping demos (cg_keepDemos), only PB, all...
 * add an option to /loadCheckpoints command to load checkpoints from other players
