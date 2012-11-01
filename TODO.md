@@ -7,7 +7,7 @@
 * add an option to /loadCheckpoints command to load checkpoints from other players
 * see the delta between old and new rec when it gets improved
 * make some infos available to players (draw jumps speed, start/stop speed)
-* check g_sendscore func (https://github.com/etlegacy/etlegacy/commit/2226767ca557a979b2f60b9d4cac77fe6527a9b8)
+
 
 ### Later or never
 
