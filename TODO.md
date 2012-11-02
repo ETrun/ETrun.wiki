@@ -4,7 +4,6 @@
 
 ### 1.0.0
 
-* add an option to /loadCheckpoints command to load checkpoints from other players
 * see the delta between old and new rec when it gets improved
 * make some infos available to players (draw jumps speed, start/stop speed)
 
