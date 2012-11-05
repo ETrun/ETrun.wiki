@@ -4,8 +4,6 @@
 
 ### 1.0.0
 
-* make some infos available to players (draw jumps speed, start/stop speed)
-
 
 ### Later or never
 
