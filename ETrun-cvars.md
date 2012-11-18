@@ -10,7 +10,7 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 <pre>Availabe flags for physics:
 
-0 - Classic
+0 - vanilla ET
 
 1 - Flat jumping
 
