@@ -28,6 +28,29 @@ Note: some cvars use bitflagged value, it means you can combine options by makin
 
 128 - Slick control</pre>
 
+Sticky values for physics:
+
+<table>
+  <tr>
+    <th>Physics</th><th>Value</th>
+  </tr>
+  <tr>
+    <td>AP (no overbounce)</td><td>255</td>
+  </tr>
+  <tr>
+    <td>AP (with overbounce)</td><td>239</td>
+  </tr>
+  <tr>
+    <td>vQ3 (no overbounce)</td><td>39</td>
+  </tr>
+  <tr>
+    <td>vQ3 (with overbounce)</td><td>3</td>
+  </tr>
+  <tr>
+    <td>vET</td><td>0</td>
+  </tr>
+</table>
+
 ### Security
 
 * **g_floodProtect** _0|1_: disable/enable flood protection. Default value is 1.
