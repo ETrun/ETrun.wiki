@@ -1,3 +1,12 @@
+## Beta 11 (23/11/2012)
+
+* added an info panel on HUD (3 new cvars, cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
+* /loadCheckpoints can now load checkpoints from other players (cf [ETrun client commands](https://github.com/boutetnico/ETrun/wiki/ETrun-client-commands))
+* added a new cvar (cg_keepAllDemos) to control how to keep demos
+* added a new cvar (cg_specLock) for persistant specLock 
+* added a new cvar (cg_autoLoadChecpoints) to automatically load your PB checkpoints 
+* did many small fixes
+
 ## Beta 10 (02/10/2012)
 
 * bring back Windows XP compatibility
