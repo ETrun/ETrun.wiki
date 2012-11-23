@@ -144,9 +144,12 @@ Sticky values for physics:
 * **cg_infoPanelX** _0-640_: info panel horizontal position. Default value is 537.
 * **cg_infoPanelY** _0-480_: info panel vertical position. Default value is 2.
 
+### Demos
+* **cg_autoDemo** _0|1_: disable/enable recording demos automatically. Default value is 0.
+* **cg_keepAllDemos** _0|1_: specify if only PB or all demos are kept. Default value is 1.
+
 ### Misc
 * **cg_drawOB** _0|1_: hide/show OverBounce detector. Default value is 0.
 * **cg_loadViewAngles** _0|1_: disable/enable restoring player view angles when loading its position. Default value is 1.
 * **cg_autoLoad** _0|1_: disable/enable automatically restore player position when he gets killed. Default value is 1.
 * **cg_viewLog** _0|1_: disable/enable displaying the game console outside of the game. Default value is 0.
-* **cg_autoDemo** _0|1_: disable/enable recording demos automatically. Default value is 0.
