@@ -113,6 +113,7 @@ Sticky values for physics:
 * **cg_checkPointsX** _0-640_: checkpoints horizontal position. Default value is 320.
 * **cg_checkPointsY** _0-480_: checkpoints vertical position. Default value is 435.
 * **cg_maxCheckPoints** _value_: maximum number of checkpoints displayed. Default value is 5.
+* **cg_autoLoadCheckpoints** _0|1_: automatically load your PB checkpoints. Default value is 0.
 
 ### Hide other players
 * **cg_hideOthers** _0|1_: disable/enable other players hiding. Default value is 1.
@@ -120,6 +121,7 @@ Sticky values for physics:
 
 ### Hide yourself from other players
 * **cg_hideMe** _0|1_: disable/enable hiding from other players. Default value is 0.
+* **cg_specLock** _0|1_: disable/enable spec lock. Default value is 0.
 
 ### Draw pressed keys
 * **cg_drawKeys** _0|1|2|3_: type of pressed keys. Use 0 to disable. Default value is 1.
@@ -136,6 +138,11 @@ Sticky values for physics:
 * **cg_popupTime** _value_: delay in msec between popups. Default value is 1000.
 * **cg_popupStayTime** _value_: time in msecs that popup will stay before fading. Default value is 2000.
 * **cg_popupFadeTime** _value_: time in msecs that popup takes to fade out. Default value is 2500.
+
+### Info panel
+* **cg_drawInfoPanel** _0|1_: hide/show info panel. Default value is 1.
+* **cg_infoPanelX** _0-640_: info panel horizontal position. Default value is 537.
+* **cg_infoPanelY** _0-480_: info panel vertical position. Default value is 2.
 
 ### Misc
 * **cg_drawOB** _0|1_: hide/show OverBounce detector. Default value is 0.
