@@ -23,6 +23,8 @@
 * add server side demos
 * accel meter HUD
 * show some map infos when it gets voted (picture ? rec count ?, if you got a rank on it)
+* in info panel, colorize jump speeds in red if jump n is slower than jump n - 1
+
 ## Site
 
 * make a tutorial on how to run a server
