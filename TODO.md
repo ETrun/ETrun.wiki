@@ -21,6 +21,7 @@
 * improve ingame chat, you see the last 10 messages like in CSS
 * add a last chance after vote pass, check Warsow and think about a way to set a timeout to prevent player to delay map changes
 * add server side demos
+* accel meter HUD
 
 ## Site
 
