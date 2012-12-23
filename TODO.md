@@ -22,7 +22,7 @@
 * add a last chance after vote pass, check Warsow and think about a way to set a timeout to prevent player to delay map changes
 * add server side demos
 * accel meter HUD
-
+* show some map infos when it gets voted (picture ? rec count ?, if you got a rank on it)
 ## Site
 
 * make a tutorial on how to run a server
