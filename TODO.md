@@ -28,7 +28,7 @@
 * save current speed at checkpoints
 * display current speed at checkpoints
 * change /rank so that it prints top10 when requester does not have records
-* change /rank command so that /rank n (http://forum.timeruns.net/viewtopic.php?f=6&t=161#p417)
+* change /rank command so that /rank n shows n rank info (http://forum.timeruns.net/viewtopic.php?f=6&t=161#p417)
 * enlarge demo list layout in main ET menu "Replay"
 
 
