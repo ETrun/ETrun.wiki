@@ -30,6 +30,8 @@
 * change /rank so that it prints top10 when requester does not have records
 * change /rank command so that /rank n shows n rank info (http://forum.timeruns.net/viewtopic.php?f=6&t=161#p417)
 * enlarge demo list layout in main ET menu "Replay"
+* add new gamemode with a timelimit and a random map change when the timelimit is reached
+* add new physics same as AP but without slick-control
 
 
 ## Site
