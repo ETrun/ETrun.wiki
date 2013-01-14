@@ -24,6 +24,12 @@
 * accel meter HUD
 * show some map infos when it gets voted (picture ? rec count ?, if you got a rank on it)
 * in info panel, colorize jump speeds in red if jump n is slower than jump n - 1
+* slick surface detector
+* save current speed at checkpoints
+* display current speed at checkpoints
+* change /rank so that it prints top10 when requester does not have records
+* enlarge demo list layout in main ET menu "Replay"
+
 
 ## Site
 
