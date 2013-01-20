@@ -32,6 +32,7 @@
 * enlarge demo list layout in main ET menu "Replay"
 * add new gamemode with a timelimit and a random map change when the timelimit is reached
 * add new physics same as AP but without slick-control
+* add a legend for scoreboard
 
 
 ## Site
