@@ -4,11 +4,6 @@
 
 ### 1.0.0
 
-* add a legend for scoreboard
-* enlarge demo list layout in main ET menu "Replay"
-* add new gamemode with a timelimit and a random map change when the timelimit is reached
-* change /rank so that it prints top10 when requester does not have records
-
 ### Later or never
 
 * add /currentRecords <runName> : It should show records of all players on the server from current round only. (lock & Wut)
@@ -27,7 +22,6 @@
 * add server side demos
 * accel meter HUD
 * show some map infos when it gets voted (picture ? rec count ?, if you got a rank on it)
-* in info panel, colorize jump speeds in red if jump n is slower than jump n - 1
 * slick surface detector
 * save current speed at checkpoints
 * display current speed at checkpoints
