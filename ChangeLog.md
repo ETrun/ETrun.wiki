@@ -1,3 +1,12 @@
+## 1.0.0 (??/01/2013)
+
+* new: added a legend for scoreboard in Echap menu
+* new: added new gamemode with a timelimit and a random map change when the timelimit is reached
+* change: enlarged demo list layout in main ET menu "Replay"
+* change: /rank so that it prints top10 when requester does not have records
+* change: /rank now displays number of records aka "rec count"
+* change: in info panel, colorize jump speeds in red if jump n is slower than jump n - 1
+
 ## Beta 11 (23/11/2012)
 
 * added an info panel on HUD (3 new cvars, cf [ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars))
