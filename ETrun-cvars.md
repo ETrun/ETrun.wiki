@@ -68,6 +68,9 @@ Sticky values for physics:
 ### Custom mapscripts
 * **g_mapScriptDirectory** _value_: name of custom mapscripts directory. Default value is "custommapscripts".
 
+### Timelimit
+* **timelimit** _value_: amount of time before a random map gets loaded. Default value is 0 (no timelimit). Requires API.
+
 ### Misc
 * **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 31.
 
