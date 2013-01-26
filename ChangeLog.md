@@ -1,4 +1,4 @@
-## 1.0.0 (??/01/2013)
+## 1.0.0 (26/01/2013)
 
 * new: added a legend for scoreboard in Echap menu
 * new: added new gamemode with a timelimit and a random map change when the timelimit is reached
