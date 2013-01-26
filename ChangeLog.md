@@ -2,10 +2,14 @@
 
 * new: added a legend for scoreboard in Echap menu
 * new: added new gamemode with a timelimit and a random map change when the timelimit is reached
+* new: added server crash log
 * change: enlarged demo list layout in main ET menu "Replay"
 * change: /rank so that it prints top10 when requester does not have records
 * change: /rank now displays number of records aka "rec count"
 * change: in info panel, colorize jump speeds in red if jump n is slower than jump n - 1
+* fix: don't load checkpoints when spectator
+* fix: don't allow bad player names
+* fix: crosshair names were displayed wrongly
 
 ## Beta 11 (23/11/2012)
 
