@@ -28,8 +28,10 @@
 * change /rank command so that /rank n shows n rank info (http://forum.timeruns.net/viewtopic.php?f=6&t=161#p417)
 * add new physics same as AP but without slick-control
 * improve timelimit
+* explain the need to login to get his time saved and displayed on scoreboard
 
 ## Site
 
 * make a tutorial on how to run a server
 * make a map database
+* explain save2/load2 for VET
