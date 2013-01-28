@@ -27,7 +27,7 @@
 * display current speed at checkpoints
 * change /rank command so that /rank n shows n rank info (http://forum.timeruns.net/viewtopic.php?f=6&t=161#p417)
 * add new physics same as AP but without slick-control
-
+* improve timelimit
 
 ## Site
 
