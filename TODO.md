@@ -29,6 +29,7 @@
 * add new physics same as AP but without slick-control
 * improve timelimit
 * explain the need to login to get his time saved and displayed on scoreboard
+* increase size of crosshair names area
 
 ## Site
 
