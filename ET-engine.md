@@ -14,3 +14,8 @@ Let see what this macro controls or each OS.
 
 * `com_dedicated` is ignored in `Sys_ConsoleInput` in `etded`
 * bundle is loaded differently in `Sys_LoadDll` and in `Sys_GetGameAPI`, in `et` it is loaded from current Application whereas in `etded` it is loaded from `Wolfenstein ET.app/`
+* `DoDrag`, `DoUpdate` are effectless in `etded`
+* `Sys_ModifierEvents`, `appEventHandler` behaves a bit differenlty in `et` than in `etded`
+* in `serviceEventHandler`, `OMExecuteAppleEventHandler` OSX Service are only handled in `et`
+* OpenGL, AGL headers are only included in `et`
+* carbon events are used in `etded` to prevent `Hitch warnings` when resizing windows (in `main`)
