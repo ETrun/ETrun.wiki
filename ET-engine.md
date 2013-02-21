@@ -24,3 +24,13 @@ Let see what this macro controls or each OS.
 
 * renderer header files (`tr_local.h`) inclusion and some OpenGL function calls (`GLimp_Shutdown`) are only done in `et`
 * in `et`, `Sys_LoadDll` function performs checks on .so files located in `homepath/mod`. It checks value of a cvar called `cl_lastVersion<cgame|ui|qagame>` with the value of a variable string called `version`. If both values match the `<cgame|ui|qagame>` module gets loaded otherwise it is deleted. Then it will look, for `<cgame|ui|qagame>` module in `basepath/etmain` and `homepath/etmain` and copy it to `homepath/mod`. If no .so file was found in `homepath/mod` it does the same in `basepath/mod`
+* `etded -v` outputs `Dedicated Server` whereas `et` doesn't
+* `etded` inits his own signal handler (`InitSig`) because it doesn't have the one from OpenGL
+* `Sys_XTimeToSysTime` is different in `et` and `etded`
+
+### Win32
+
+note: there isn't `homepath` and `basepath` in Windows but only `gamepath`
+
+* in `et`, `Sys_LoadDll` performs check when `qagame` is loaded and client is connected to a pure server
+* in `et`, some inputs like `in_` are initialized
