@@ -2,10 +2,10 @@
 
 Both binaries share same source code.
 But there is a preprocessor macro called `DEDICATED` to control the build target.
-According to SCons build script (SConstruct), it can take following values:
-> 	0 - client
+According to SCons build script (SConstruct), `DEDICATED` is only defined when `etded` is built.
 
-> 	1 - dedicated server
+Let see what this macro controls or each OS.
 
-> 	2 - both (default)
+### Mac
 
+* `com_dedicated` is ignored in `Sys_ConsoleInput` in `etded`
