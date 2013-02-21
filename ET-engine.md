@@ -19,3 +19,7 @@ Let see what this macro controls or each OS.
 * in `serviceEventHandler`, `OMExecuteAppleEventHandler` OSX Service are only handled in `et`
 * OpenGL, AGL headers are only included in `et`
 * carbon events are used in `etded` to prevent `Hitch warnings` when resizing windows (in `main`)
+
+### Unix
+
+* renderer header files (`tr_local.h`) inclusion and some OpenGL function calls (`GLimp_Shutdown`) are only done in `et`
