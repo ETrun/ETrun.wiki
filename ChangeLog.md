@@ -1,3 +1,11 @@
+## 1.0.1 (xx/02/2013)
+
+* fix: 2 bugs that were causing server crash
+* new: added a new server cvar g_debugLog
+* change: replaced autotools by CMake
+* change: better test scripts for Linux / OSX
+* change: many useless and dead code removed (4k+ lines)
+
 ## 1.0.0 (26/01/2013)
 
 * new: added a legend for scoreboard in Echap menu
