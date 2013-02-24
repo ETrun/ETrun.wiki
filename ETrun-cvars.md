@@ -96,6 +96,8 @@ Sticky values for physics:
 
 * **g_cupMode** _0|1_: disable/enable cup mode. Default value is 0.
 
+* **g_debugLog** _0|1_: disable/enable debug logging. Default value is 0.
+
 ## Client side
 
 ### Speed meter
