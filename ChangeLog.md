@@ -1,4 +1,4 @@
-## 1.0.1 (xx/02/2013)
+## 1.0.1 (25/02/2013)
 
 * fix: 2 bugs that were causing server crash
 * new: added a new server cvar g_debugLog
