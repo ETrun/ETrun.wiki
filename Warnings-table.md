@@ -7,3 +7,5 @@ Warnings introduced in ETrun:
 * G_ScriptAction_EndRound ignored
 * G_ScriptAction_SetWinner ignored
 * G_ScriptAction_SetDefendingTeam ignored
+* G_ScriptAction_ConstructibleConstructXPBonus
+* G_ScriptAction_ConstructibleDestructXPBonus ignored
