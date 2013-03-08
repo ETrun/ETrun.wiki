@@ -17,6 +17,7 @@
 * kj
 * ldtj_b1
 * tutorialjump
+* battery
 
 ## Adding timerun entities to an existing map script
 
