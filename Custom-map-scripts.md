@@ -73,7 +73,53 @@ Basically, you can copy/paste these entities and change `origin` to coordinates 
 
 To get coordinates you can use ingame command `/viewpos`.
 
-Then make the same for stop entity, and make sure to use the same run `name`, to replace `start_` with `stop_` and to change `target` & `targetname`.
+Then make the same for stop entity, and make sure to:
+- use the same run `name` (e.g. name "East to truck")
+- replace `start_` with `stop_` (e.g. target_startTimer -> target_stopTimer, )
+- change `target` & `targetname` (e.g. targetname "starttimer1" -> targetname "stoptimer1")
+
+Here is an example of stopping point:
+
+<pre>
+// Trigger multiple
+create
+{
+	origin "340 -500 600" // x y z coordinates of entity position
+	mins "-28 -24 -20"
+	maxs "28 24 20"
+	classname "trigger_multiple"
+	target "stoptimer1" // *changed to stop
+	contents "1073741824"
+}
+// Start timer
+create
+{
+	origin "340 -500 600" // x y z coordinates of entity position
+	classname "target_stopTimer"  // *changed to stop
+	targetname "stoptimer1" // *changed to stop
+	name "East to truck" // Run name
+}
+// Colored stop_1 entity
+create
+{
+	origin "340 -500 600" // x y z coordinates of entity position
+	classname "misc_gamemodel"
+	mins "-90 -90 -25"
+	maxs "90 90 25"
+	model "models/mapobjects/timerun/stop_1.md3" // *changed to stop
+	fps "12"
+	frames "26"
+	start "0"
+	spawnflags "2"
+}
+</pre>
+
+If you are making more running paths, be sure to use sequenced numbers:
+
+PATH1: "starttimer1", "stoptimer1", "...timerun/start_1.md3", "timerun/stop_1.md3"
+
+PATH2: "starttimer2", "stoptimer2", "...timerun/start_2.md3", "timerun/stop_2.md3"
+etc.
 
 ### Checkpoints
 
