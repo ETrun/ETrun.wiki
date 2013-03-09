@@ -9,3 +9,5 @@ Warnings introduced in ETrun:
 * G_ScriptAction_SetDefendingTeam ignored
 * G_ScriptAction_ConstructibleConstructXPBonus
 * G_ScriptAction_ConstructibleDestructXPBonus ignored
+* G_ScriptAction_SetMainObjective ignored
+* G_ScriptAction_AIScriptName ignored
