@@ -2,7 +2,7 @@
 
 ## ETrun
 
-### 1.0.0
+### 1.0.2
 
 ### Later or never
 
@@ -28,6 +28,7 @@
 * improve timelimit
 * explain the need to login to get his time saved and displayed on scoreboard
 * increase size of crosshair names area
+* add a cvar to make triggers visible to help script makers, enabled server-side
 
 ## Site
 
