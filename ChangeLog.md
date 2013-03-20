@@ -1,7 +1,7 @@
 ## 1.0.2 (20/03/2013)
 
 * fix: trigger exploit with map restart / match reset
-* fix: exploit when falling in VET
+* fix: exploit when falling to death in VET (timer wouldn't restart)
 
 ## 1.0.1 (25/02/2013)
 
