@@ -1,3 +1,8 @@
+## 1.0.2 (20/03/2013)
+
+* fix: trigger exploit with map restart / match reset
+* fix: exploit when falling in VET
+
 ## 1.0.1 (25/02/2013)
 
 * fix: 2 bugs that were causing server crash
