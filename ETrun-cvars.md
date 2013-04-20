@@ -41,7 +41,7 @@ Sticky values for physics:
     <td>AP (with overbounce)</td><td>239</td>
   </tr>
   <tr>
-    <td>vQ3 (no overbounce)</td><td>39</td>
+    <td>vQ3 (no overbounce)</td><td>19</td>
   </tr>
   <tr>
     <td>vQ3 (with overbounce)</td><td>3</td>
