@@ -1,3 +1,18 @@
+## 1.1.0 (XX/05/2013)
+
+* new: cvar cg_loadWeapon to restore weapon with /load and position autoloading [#25](https://github.com/boutetnico/ETrun/issues/25)
+* new: added custom map scripts to remove secrets on some maps [#18](https://github.com/boutetnico/ETrun/issues/18)
+* new: added GeoIP support [#29](https://github.com/boutetnico/ETrun/issues/29)
+* new: cup mode support [#31](https://github.com/boutetnico/ETrun/issues/31)
+* new: added specific map settings [#28](https://github.com/boutetnico/ETrun/issues/28)
+* new: removed save2/load2 and added a strict save/load mode
+* new: draw beginning of players IP & max FPS in /players command [#40](https://github.com/boutetnico/ETrun/issues/40)
+* fix: doublejump loss issue [#9](https://github.com/boutetnico/ETrun/issues/9)
+* fix: increased crosshair names detection area [#22](https://github.com/boutetnico/ETrun/issues/22)
+* fix: saving demo with special characters in run names failed [#37](https://github.com/boutetnico/ETrun/issues/37)
+* fix: binocular bug introduced in 1.0.2  [#26](https://github.com/boutetnico/ETrun/issues/26)
+* fix: timer bug. Best time of session when you spec somebody doing a faster time becomes your best time  [#27](https://github.com/boutetnico/ETrun/issues/27)
+
 ## 1.0.2 (20/03/2013)
 
 * fix: trigger exploit with map restart / match reset
