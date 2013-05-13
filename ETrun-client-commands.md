@@ -1,6 +1,6 @@
 ## Position
 
-### Classic save/load
+### Save/load
 
 <pre>
 /save [slot id]
@@ -10,23 +10,7 @@ Saves your current position to the given slot id (0 by default).
 <pre>
 /load [slot id]
 </pre>
-Loads your saved slot id (0 by default) position and view angles if cg_loadViewAngles = 1.
-
-### Save2 / load2
-
-These two commands use independent position slots from classic save/load:
-
-<pre>
-/save2 [slot id]
-</pre>
-Saves your current position to the given slot id (0 by default).
-Note: this can only be used while your timer is not active.
-
-<pre>
-/load [slot id]
-</pre>
-Loads your saved slot id (0 by default) position and view angles if cg_loadViewAngles = 1.
-Note: your timer will be stopped if you use this command while it is active.
+Loads your saved slot id (0 by default) position, view angles if cg_loadViewAngles = 1 and weapon if cg_loadWeapon = 1.
 
 ## Timeruns.net related
 
@@ -59,6 +43,11 @@ List ETrun commands or show help about given command if any.
 </pre>
 List from -5 to +5 records times & ranks.
 When no option provided, this command will only work if requester if logged in, it will gives his rank on first run of current map with current physics settings. Otherwise, it will give output according to given options.
+
+<pre>
+/loadCheckpoints [userName] [runName or id]
+</pre>
+It will load PB checkpoints according to given options.
 
 ## Misc
 
