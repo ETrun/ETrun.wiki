@@ -82,17 +82,19 @@ Sticky values for physics:
 
 <pre>Availabe flags for g_enableMapEntities:
 
-0 - Disable the following entities
+0 - Classic settings
 
-1 - Kill entities
+1 - Force kill entities to work
 
-2 - Hurt entities
+2 - Force hurt entities to work
 
 4 - Jumppads (trigger_push)
 
 8 - Velocity jumppads (trigger_push_velocity)
 
-16 - Location jumppads (using target_location)</pre>
+16 - Location jumppads (using target_location)
+
+32 - Disable hurt entities</pre>
 
 * **g_forceTimerReset** _0|1_: turn off/on bypass "wait 9999" on start triggers preventing timer to reset. Default value is 1.
 
