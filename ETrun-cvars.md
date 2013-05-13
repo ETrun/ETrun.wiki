@@ -82,7 +82,7 @@ Sticky values for physics:
 
 <pre>Availabe flags for g_enableMapEntities:
 
-0 - Classic
+0 - Disable the following entities
 
 1 - Kill entities
 
