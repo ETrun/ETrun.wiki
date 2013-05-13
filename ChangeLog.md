@@ -1,4 +1,4 @@
-## 1.1.0 (XX/05/2013)
+## 1.1.0 (13/05/2013)
 
 * new: cvar cg_loadWeapon to restore weapon with /load and position autoloading [#25](https://github.com/boutetnico/ETrun/issues/25)
 * new: added custom map scripts to remove secrets on some maps [#18](https://github.com/boutetnico/ETrun/issues/18)
