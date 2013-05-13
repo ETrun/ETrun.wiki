@@ -61,15 +61,21 @@ Sticky values for physics:
 
 * **g_maxNameChanges** _value_: maximum name changes allowed by map. Use -1 to disable. Default value is 3.
 
-### API
+### Timeruns.net API
 * **g_useAPI** _0|1_: disable/enable use of API module. Default value is 0.
-* **g_APImodulePath** _value_: absolute path to API module. Default value is "".
+* **g_APImoduleName** _value_: name of API module (the module must be located in fs_homepath or fs_basepath). Default value is "timeruns.mod".
+* **g_cupMode** _0|1_: disable/enable cup mode. Default value is 0.
+* **g_cupKey** _value_: access key to be used while server is in cup mode and to send records for an event on timeruns.net. Default value is "".
 
 ### Custom mapscripts
 * **g_mapScriptDirectory** _value_: name of custom mapscripts directory. Default value is "custommapscripts".
 
 ### Timelimit
 * **timelimit** _value_: amount of time before a random map gets loaded. Default value is 0 (no timelimit). Requires API.
+
+### GeoIP
+* **g_useGeoIP** _0|1_: disable/enable use of GeoIP. Default value is 1.
+* **g_geoIPDbPath** _value_: Path to GeoIP database inside etrun directory. Default value is "GeoIP.dat".
 
 ### Misc
 * **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 31.
@@ -90,13 +96,13 @@ Sticky values for physics:
 
 * **g_forceTimerReset** _0|1_: turn off/on bypass "wait 9999" on start triggers preventing timer to reset. Default value is 1.
 
-* **g_holdDoorsOpen** _0|1_: disable/enable doors staying open once open. Default value is 0.
+* **g_holdDoorsOpen** _0|1_: disable/enable doors staying open once open. Default value is 1.
 
 * **g_disableDrowning** _0|1_: disable/enable drowning. Default value is 1.
 
-* **g_cupMode** _0|1_: disable/enable cup mode. Default value is 0.
-
 * **g_debugLog** _0|1_: disable/enable debug logging. Default value is 0.
+
+* **g_strictSaveLoad** _0|1_: disable/enable [strict save/load mode](https://github.com/boutetnico/ETrun/issues/41). Default value is 0.
 
 ## Client side
 
@@ -153,8 +159,14 @@ Sticky values for physics:
 * **cg_autoDemo** _0|1_: disable/enable recording demos automatically. Default value is 0.
 * **cg_keepAllDemos** _0|1_: specify if only PB or all demos are kept. Default value is 1.
 
+### Save/load related
+* **cg_loadViewAngles** _0|1_: disable/enable restoring player view angles when loading its position. Default value is 1.
+* **cg_loadWeapon** _0|1_: disable/enable restoring player weapon when loading its position. Default value is 1.
+* **cg_autoLoad** _0|1_: disable/enable automatically restore player position when he gets killed. Default value is 1.
+
 ### Misc
 * **cg_drawOB** _0|1_: hide/show OverBounce detector. Default value is 0.
-* **cg_loadViewAngles** _0|1_: disable/enable restoring player view angles when loading its position. Default value is 1.
-* **cg_autoLoad** _0|1_: disable/enable automatically restore player position when he gets killed. Default value is 1.
 * **cg_viewLog** _0|1_: disable/enable displaying the game console outside of the game. Default value is 0.
+
+### Scoreboard
+* **cg_countryFlags** _0|1_: disable/enable displaying country flags on scoreboard (server needs to support GeoIP). Default value is 0.
