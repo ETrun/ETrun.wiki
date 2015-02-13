@@ -1,6 +1,6 @@
 # ETrun documentation
 
-Before anything you should read the [README](https://github.com/ETrun/ETrun/master/README.md).
+Before anything you should read the [README](https://github.com/ETrun/ETrun/blob/master/README.md).
 
 ## User oriented pages
 
