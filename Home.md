@@ -1,21 +1,21 @@
 # ETrun documentation
 
-Before anything you should read the [README](https://github.com/boutetnico/ETrun/master/README.md).
+Before anything you should read the [README](https://github.com/ETrun/ETrun/master/README.md).
 
 ## User oriented pages
 
-[ETrun cvars](https://github.com/boutetnico/ETrun/wiki/ETrun-cvars)
+[ETrun cvars](https://github.com/ETrun/ETrun/wiki/ETrun-cvars)
 
-[ETrun client commands](https://github.com/boutetnico/ETrun/wiki/ETrun-client-commands)
+[ETrun client commands](https://github.com/ETrun/ETrun/wiki/ETrun-client-commands)
 
 ## Developper oriented pages
 
-[TODO list](https://github.com/boutetnico/ETrun/wiki/TODO)
+[TODO list](https://github.com/ETrun/ETrun/wiki/TODO)
 
-[ChangeLog](https://github.com/boutetnico/ETrun/wiki/ChangeLog)
+[ChangeLog](https://github.com/ETrun/ETrun/wiki/ChangeLog)
 
-[Custom map scripts](https://github.com/boutetnico/ETrun/wiki/Custom-map-scripts)
+[Custom map scripts](https://github.com/ETrun/ETrun/wiki/Custom-map-scripts)
 
-[Warnings table](https://github.com/boutetnico/ETrun/wiki/Warnings-table)
+[Warnings table](https://github.com/ETrun/ETrun/wiki/Warnings-table)
 
-[Overbounce info](https://github.com/boutetnico/ETrun/wiki/Overbounce)
+[Overbounce info](https://github.com/ETrun/ETrun/wiki/Overbounce)
