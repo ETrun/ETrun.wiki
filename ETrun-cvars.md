@@ -77,11 +77,11 @@ Sticky values for physics:
 * **g_useGeoIP** _0|1_: disable/enable use of GeoIP. Default value is 1.
 * **g_geoIPDbPath** _value_: Path to GeoIP database inside etrun directory. Default value is "GeoIP.dat".
 
-### Misc
-* **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 31.
-
 ### Logging
 * **g_chatLog** _0|1_: disable/enable separate player chat file logging (chat.log). Default value is 1. Introduced in 1.2.0.
+
+### Misc
+* **g_enableMapEntities** _value_: enable entities according to the given **bitflagged** _value_. Default value is 31.
 
 <pre>Availabe flags for g_enableMapEntities:
 
