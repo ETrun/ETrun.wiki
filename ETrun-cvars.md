@@ -145,7 +145,7 @@ Sticky values for physics:
 * **cg_keysY** _0-480_: keys vertical position. Default value is 210.
 * **cg_keysSize** _value_: size of displayed keys. Default value is 64.
 
-### Authentification
+### Authentication
 * **cg_timerunsToken** _value_: store your timeruns.net authentification token. Default value is "".
 * **cg_autoLogin** _0|1_: disable/enable auto login. Default value is 0.
 
