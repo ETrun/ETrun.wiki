@@ -4,9 +4,11 @@ Before anything you should read the [README](https://github.com/ETrun/ETrun/blob
 
 ## User oriented pages
 
-[ETrun cvars](https://github.com/ETrun/ETrun/wiki/ETrun-cvars)
+[ETrun client cvars](https://github.com/ETrun/ETrun/wiki/ETrun-client-cvars)
 
 [ETrun client commands](https://github.com/ETrun/ETrun/wiki/ETrun-client-commands)
+
+[ETrun server cvars](https://github.com/ETrun/ETrun/wiki/ETrun-server-cvars)
 
 ## Developper oriented pages
 
