@@ -46,6 +46,7 @@
 * **cg_drawInfoPanel** _0|1_: hide/show info panel. Default value is 1.
 * **cg_infoPanelX** _0-640_: info panel horizontal position. Default value is 537.
 * **cg_infoPanelY** _0-480_: info panel vertical position. Default value is 2.
+* **cg_minStartSpeed** _value_: minimum start speed to trigger red color in info panel. Default value is 0. Use 0 to disable. Introduced in 1.2.0.
 
 ## Demos
 * **cg_autoDemo** _0|1_: disable/enable recording demos automatically. Default value is 0.
