@@ -59,6 +59,7 @@
 
 ## Misc
 * **cg_drawOB** _0|1_: hide/show OverBounce detector. Default value is 0.
+* **cg_drawSlick** _0|1_: hide/show slick surface detector. Default value is 0.
 * **cg_viewLog** _0|1_: disable/enable displaying the game console outside of the game. Default value is 0.
 
 ## Scoreboard
