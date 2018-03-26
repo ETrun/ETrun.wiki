@@ -61,6 +61,7 @@
 * **cg_drawOB** _0|1_: hide/show OverBounce detector. Default value is 0.
 * **cg_drawSlick** _0|1_: hide/show slick surface detector. Default value is 0.
 * **cg_viewLog** _0|1_: disable/enable displaying the game console outside of the game. Default value is 0.
+* **cg_noclipSpeed** _value_: set speed used while using `/noclip`. Default value is 1000.
 
 ## Scoreboard
 * **cg_countryFlags** _0|1_: disable/enable displaying country flags on scoreboard (server needs to support GeoIP). Default value is 0.
