@@ -1,1 +1,0 @@
-Please refer to https://github.com/ETrun/ETrun/releases
